@@ -1,0 +1,1 @@
+[На главную](https://github.com/justxale/sight-of-strings/wiki)
