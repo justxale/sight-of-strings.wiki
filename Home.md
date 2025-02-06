@@ -1,1 +1,3 @@
-Welcome to the sight-of-strings wiki!
+# Начало
+
+Добро пожаловать на хранилище знаний!
