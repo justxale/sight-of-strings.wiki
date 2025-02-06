@@ -7,7 +7,7 @@
 - [Иксаевцы](https://github.com/justxale/sight-of-strings/wiki/%D0%98%D0%BA%D1%81%D0%B0%D0%B5%D0%B2%D1%86%D1%8B)
 - [Псиконы](https://github.com/justxale/sight-of-strings/wiki/%D0%9F%D1%81%D0%B8%D0%BA%D0%BE%D0%BD%D1%8B)
 - [Стимкоры](https://github.com/justxale/sight-of-strings/wiki/%D0%A1%D1%82%D0%B8%D0%BC%D0%BA%D0%BE%D1%80%D1%8B)
-
+---
 - [Гномы](https://dnd.su/race/83-gnome)
 - [Дварф](https://dnd.su/race/78-dwarf)
 - [Драконорождённый](https://dnd.su/race/82-dragonborn)
